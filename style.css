@@ -1,0 +1,271 @@
+:root {
+    --primary-color: #333;
+    --accent-color: #00bcd4;
+    --light-color: #f4f4f4;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color :var(--light-color);
+    color :#333;
+    font-family: "segoe UI",Arial, sans-serif;
+    margin: 0;
+}
+nav {
+    background-color:var(--primary-color);
+    color :white;
+    padding: 15px;
+    display : flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav h2 {
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap :20px;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+#home {
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#home h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+#home h2 {
+    font-size: 28px;
+    color :#555;
+}
+#home p {
+    font-size: 18px;
+    margin:20px 0;
+}
+#home a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+#about {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+#about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+#about p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+#skills {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#skills h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+#projects {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+
+#projects h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    width: 250px;
+    padding: 25px;
+    background-color: var(--light-color);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    font-size: 22px;
+}
+
+.project-card p {
+    line-height: 1.5;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background-color:var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+#contact {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#contact h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+#contact p {
+    font-size: 18px;
+    margin: 10px;
+}
+
+#contact a {
+    display: inline-block;
+    margin-top: 20px;
+    background-color:var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+footer {
+    background-color:var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width:600px) {
+    nav {
+        flex-direction: column;
+        gap:15px;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap : 10px;
+    }
+    #home h1 {
+        font-size: 35px;
+    }
+    #home h2 {
+        font-size: 22px;
+    }
+    .project-card {
+        width:80px;
+    }
+}
+nav a:hover {
+    color : var(--accent-color);
+}
+#home a:hover,
+#contact a:hover,
+.project-card a:hover {
+    background-color :var(--accent-color)
+}
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+.social-links {
+    margin-top: 30px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.social-links a:hover {
+    background-color: var(--accent-color)
+}
+.profile-pic {
+    animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+        0% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+        100% {
+            transform: translateY(0);
+        }
+    }
+    #home .resume-button {
+        margin-top: 15px;
+        background-color: var(--accent-color);
+        color: white;
+        padding: 20px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+    #welcomeBtn {
+        margin-top: 15px;
+        background-color: var(--accent-color);
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    #welcomeBtn:hover {
+        background-color: var(--primary-color);
+    }
+    #home .buttons {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+        justify-content: center;
+    }
+    

@@ -3,88 +3,283 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yaswanth protfolio</title>
+
+    <title>Yaswanth | Web Developer Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <nav>
-        <h2>Yaswanth</h2>
-        <ul>
-            <button id="darkModeBtn">Dark Mode</button>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">Yaswanth.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-    </nav> 
-    <section id="home">
-        <img src="profile.jpg.png" alt="yaswanth"class="profile-pic">
-        <h1>Hi, I'm Yaswanth</h1>
-        <h2>i'm a beginner web developer</h2>
-        <p>welome to my personal portfolio website.</p>
-        <div class="buttons">
-        <a href="#contact">Contact Me</a>
-        <a href="resume.pdf" download>Download Resume</a>
-        </div>
-        <button id="welcomeBtn">Say Hello 👋</button>
-        </section>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hi! im yaswanth, im from small village bainetivaripalem.
-                im done my btech from pbr vits kavali, I have intrested in games and 
-                learning new things . Now im creating a simple website.
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="intro">Hello, I'm</p>
+
+            <h1>Yaswanth</h1>
+
+            <h2>Web Developer & Programmer</h2>
+
+            <p class="hero-text">
+                I create responsive websites and interactive web applications
+                while continuously learning and improving my development skills.
             </p>
-        </section>
-        <section id="skills">
-            <h2>My Skills</h2>
-            <div class="skill-container">
-                <div class="skill">Html</div>
-                <div class="skill">css</div>
-                <div class="skill">java</div>
-                <div class="skill">c</div>
-                <div class="skill">python</div>                
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    View My Projects
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
             </div>
-        </section>
-        <section id="projects">
-    <h2>My Projects</h2>
-    <div class="projects-container">
-        <div class="project-card">
-            <h3>Personal Portfolio</h3>
-            <p>
-                My first portfolio website created using HTML and CSS.
-            </p>
-            <a href="#">View Project</a>
+
         </div>
-        <div class="project-card">
-            <h3>Calculator</h3>
-            <p>
-                A simple calculator project created while learning programming.
-            </p>
-            <a href="calculator/index.html" target="_blank">View Project</a>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <div class="section-title">
+            <p>Get To Know Me</p>
+            <h2>About Me</h2>
         </div>
-        <div class="project-card">
-            <h3>E-commerce Website</h3>
-            <p>
-                A responsive e-commerce website with product search, category filtering,shopping cart, quantity controls
-                ,and checkout functionality.
+
+        <div class="about-content">
+
+            <div class="about-image">
+                <img src="profile.jpg.png" alt="Yaswanth">
+            </div>
+
+            <div class="about-text">
+
+                <h3>I'm a Developer Who Loves Building Things</h3>
+
+                <p>
+                    I'm a passionate learner interested in web development
+                    and programming. I enjoy creating projects that help me
+                    understand how real-world applications work.
                 </p>
-            <a href="https://yaswanth261006.github.io/ecommerce" target="_blank">View Project</a>
+
+                <p>
+                    I am continuously improving my skills by building projects,
+                    learning new technologies, and exploring better ways to
+                    solve problems.
+                </p>
+
+                <a href="#contact" class="btn primary-btn">
+                    Let's Connect
+                </a>
+
+            </div>
+
         </div>
-    </div>
-</section>
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email:yashwanth93907@gmail.com</p>
-    <p>Phone:9390723083</p>
-    <a href="mailto:yashwanth93907@gmail.com">Send Me an Email</a>
-    <div class="social-links">
-        <a href="https://instagram.com/_yxshh_0"target="_blank">Instagram</a>
-    </div>
-</section>
-<footer>
-    <p>@2026 Yaswanth. All Rights Reserved.</p>
-</footer>
-<script src="script.js"></script>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+
+        <div class="section-title">
+            <p>What I Work With</p>
+            <h2>My Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span>🌐</span>
+                <h3>HTML</h3>
+                <p>Building structured and semantic web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🎨</span>
+                <h3>CSS</h3>
+                <p>Creating responsive and attractive user interfaces.</p>
+            </div>
+
+            <div class="skill-card">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+                <p>Adding interactivity and functionality to websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🐍</span>
+                <h3>Python</h3>
+                <p>Learning programming concepts and problem solving.</p>
+            </div>
+
+            <div class="skill-card">
+                <span>💻</span>
+                <h3>Git & GitHub</h3>
+                <p>Managing projects and publishing websites online.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <div class="section-title">
+            <p>My Recent Work</p>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+
+            <!-- Portfolio Project -->
+            <div class="project-card">
+
+                <div class="project-icon">🌐</div>
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A responsive personal portfolio website showcasing
+                    my skills, projects, and development journey.
+                </p>
+
+                <a href="#" class="project-link">
+                    Current Website →
+                </a>
+
+            </div>
+
+
+            <!-- Calculator Project -->
+            <div class="project-card">
+
+                <div class="project-icon">🧮</div>
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A functional calculator built with HTML, CSS, and
+                    JavaScript with interactive operations.
+                </p>
+
+                <a
+                    href="calculator/index.html"
+                    target="_blank"
+                    class="project-link"
+                >
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <!-- E-Commerce Project -->
+            <div class="project-card">
+
+                <div class="project-icon">🛒</div>
+
+                <h3>E-Commerce Website</h3>
+
+                <p>
+                    A responsive e-commerce website featuring product
+                    search, category filtering, shopping cart,
+                    quantity controls, and checkout functionality.
+                </p>
+
+                <a
+                    href="https://yaswanth261006.github.io/ecommerce/"
+                    target="_blank"
+                    class="project-link"
+                >
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+
+        <div class="section-title">
+            <p>Have a Project in Mind?</p>
+            <h2>Let's Connect</h2>
+        </div>
+
+        <p class="contact-text">
+            I'm always interested in learning, building new projects,
+            and connecting with people who share a passion for technology.
+        </p>
+
+        <div class="contact-buttons">
+
+            <a
+                href="yashwanth93907@gmail.com"
+                class="btn primary-btn"
+            >
+                📧 Email Me
+            </a>
+
+            <a
+                href="https://www.instagram.com/_yxshh_0?igsh=MW9kdGc5OTJ2aXNnaQ=="
+                target="_blank"
+                class="btn secondary-btn"
+            >
+                📷 Instagram
+            </a>
+            <a
+                href="https://github.com/yaswanth261006"
+                target="_blank"
+                class="btn secondary-btn"
+            >
+                💻 GitHub
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Yaswanth. Built with HTML, CSS & JavaScript.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
